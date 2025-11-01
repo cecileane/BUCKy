@@ -160,7 +160,7 @@ public:
         table[topIndex][gene] += count;
     }
 
-    virtual void getCounts(int topIndex, unordered_map<int, double>& geneCounts) {
+    virtual void getCounts(int topIndex, boost::unordered_map<int, double>& geneCounts) {
         for (int i = 0; i < table[topIndex].size(); i++) {
             geneCounts[i] = table[topIndex][i];
         }
@@ -354,7 +354,7 @@ public:
 private:
     vector<string> tops;
     vector<vector<GeneCounts> > topGeneCounts;
-    unordered_map<string, int> topIndexMap;
+    boost::unordered_map<string, int> topIndexMap;
 };
 
 #endif
